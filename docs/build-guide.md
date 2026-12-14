@@ -33,7 +33,7 @@ Do the build in two stages: get it all working on the bench, then fit it in the 
 3. **Test-fit the new screen** in the recess and design or adjust the bezel. Measure the recess opening and depth carefully before printing. Print in PETG or ASA rather than PLA, because PLA softens in a hot car.
 4. **Mount the Pi** behind the dash or glovebox, away from heater ducts, with air around the cooler.
 5. **Run the power** as in [wiring.md](wiring.md): add-a-fuse taps, off-delay relay, buck converter and optocoupler. Put the relay and converter somewhere you can reach later.
-6. **Audio:** plug the USB sound card into the FM transmitter or MOST AUX interface.
+6. **Audio:** fit the AUX lead to the Concert radio, enable AUX in module 56, and plug the lead into the USB sound card.
 7. **Mic** to the headliner or A-pillar. **Dongle** somewhere with a clear Wi-Fi path, not inside a metal bracket.
 8. **Battery on, key on.** CarPlay should come up in around 20 to 30 seconds. Check sound, Siri, a call, and a key-off shutdown.
 9. **Refit the trim.**
@@ -42,7 +42,7 @@ Keep the factory screen. Putting it back makes the car standard again.
 
 ## Things worth knowing
 
-- **The MMI knob won't control CarPlay.** It still runs the factory radio and nav, but the knob talks over the car's MOST bus, which a Pi can't easily read. Use the touchscreen. Steering-wheel buttons over CAN are a possible next step.
+- **The radio knob won't control CarPlay.** It still runs the factory radio. Use the touchscreen. Steering-wheel buttons over CAN are a possible next step.
 - **Boot time** is about 20 to 30 seconds. Using an NVMe SSD instead of the SD card makes it a bit faster and more robust.
 - **Updates:** run `CARPLAY_VERSION=<new version> ./scripts/setup-pi.sh` to install a newer react-carplay release.
 - **MOT:** the screen must not block your view of the road or warning lights, and it must be secure.

@@ -24,14 +24,12 @@ Prices are rough UK prices as of December 2026. Shop around: most of this is on 
 | 2x add-a-fuse taps (mini or micro, check your fuse box) + 1A and 3A fuses | Fused feeds from the fuse panel | £8 |
 | Wire, crimps, heatshrink, loom tape | Neat, safe install | £10 |
 
-## Audio into the car (pick one, see [wiring.md](wiring.md#audio))
+## Audio into the car (see [wiring.md](wiring.md#audio))
 
 | Part | Approx. |
 |---|---|
-| Hidden MMI 2G AUX: 4 VW/Audi repair wires + 3.5mm lead (needs OBDeleven/VCDS for coding) | £10 to £15 |
-| MOST fibre AUX-in interface, second-hand | varies, often well under new price |
-| FM transmitter with 3.5mm input (bench testing only) | £10 to £20 |
-| MOST fibre AUX-in interface for MMI 2G High | £225 to £290 new |
+| Concert/Symphony AUX retrofit lead (rear connector to 3.5mm) | £10 to £40 |
+| OBDeleven or VCDS, to enable AUX in module 56 | £50 to £250 (or borrow one) |
 
 ## Fitting
 
@@ -45,8 +43,7 @@ Prices are rough UK prices as of December 2026. Shop around: most of this is on 
 
 | Build | Approx. |
 |---|---|
-| Core + power + hidden AUX (if your car supports it) | £270 to £330 |
-| Core + power + MOST AUX interface | £480 to £600 |
+| Core + power + AUX lead | £270 to £330, plus a coding tool if you don't have one |
 
 ## Optional later
 

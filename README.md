@@ -1,19 +1,19 @@
 # A5
 
-DIY wireless Apple CarPlay screen for a 2007 Audi A5 (B8 / 8T) with MMI 2G navigation.
+DIY wireless Apple CarPlay screen for an Audi A5 (B8 / 8T) with the Audi Concert radio (no MMI, no nav).
 
-The factory MMI 2G system can't run CarPlay. It has no Wi-Fi, no USB that can project a phone, and no Apple authentication chip. So this project replaces the factory screen with a modern touchscreen running CarPlay on a Raspberry Pi, and keeps the rest of the car's audio system.
+The factory Concert radio can't run CarPlay. It has no Wi-Fi, no USB that can project a phone, and no Apple authentication chip. So this project replaces the factory screen with a modern touchscreen running CarPlay on a Raspberry Pi, and keeps the rest of the car's audio system.
 
 ```
 iPhone ))) Carlinkit dongle ── Raspberry Pi 5 ── 10.1" touchscreen (in the factory screen's place)
                                     │
-                               USB sound card ── car audio input (MOST AUX interface or FM)
+                               USB sound card ── Concert radio AUX input (retrofit lead + coding)
                                     │
                12V ignition sense + timer relay ── clean power on and off with the key
 ```
 
 - CarPlay software: [react-carplay](https://github.com/rhysmorgan134/react-carplay) (open source), using a Carlinkit CPC200-CCPA dongle for Apple's authentication.
-- Roughly £270 to £330 with an FM transmitter for audio, or £480 to £600 with a proper MOST AUX interface.
+- Roughly £270 to £330 in parts.
 
 ## Contents
 
