@@ -1,0 +1,12 @@
+[Unit]
+Description=A5 ignition-sense safe shutdown
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /usr/local/bin/a5-ignition-watch --gpio @GPIO@ --delay @DELAY@
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
