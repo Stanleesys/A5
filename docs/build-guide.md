@@ -5,7 +5,7 @@ Do the build in two stages: get it all working on the bench, then fit it in the 
 ## Stage 1: bench build (an evening)
 
 1. **Flash the SD card** with Raspberry Pi Imager: *Raspberry Pi OS (64-bit)*, the desktop version. In the Imager settings, set a username, your Wi-Fi and SSH.
-2. **Plug in** the screen, Carlinkit dongle, USB sound card and mic. Power the Pi from its normal USB-C supply for now.
+2. **Plug in** a monitor or TV for now (the car screen comes later, see [display.md](display.md)), the Carlinkit dongle, USB sound card and mic. Power the Pi from its normal USB-C supply for now.
 3. **Get this repo onto the Pi** and run the setup script. `SKIP_SHUTDOWN=1` stops the ignition service shutting the Pi down while nothing is wired to GPIO17:
 
    ```bash
@@ -30,7 +30,7 @@ Do the build in two stages: get it all working on the bench, then fit it in the 
 
 1. **Battery off.** Wait a few minutes so the modules go to sleep.
 2. **Remove the factory screen.** Prise off the trim around the screen with plastic tools, undo the screws and unplug it. Keep every clip and screw in labelled bags.
-3. **Test-fit the new screen** in the recess and design or adjust the bezel. Measure the recess opening and depth carefully before printing. Print in PETG or ASA rather than PLA, because PLA softens in a hot car.
+3. **Mount the Audi-style housing** with its own bracket, after getting its panel working from the Pi on the bench (see [display.md](display.md)).
 4. **Mount the Pi** behind the dash or glovebox, away from heater ducts, with air around the cooler.
 5. **Run the power** as in [wiring.md](wiring.md): add-a-fuse taps, off-delay relay, buck converter and optocoupler. Put the relay and converter somewhere you can reach later.
 6. **Audio:** fit the AUX lead to the Concert radio, enable AUX in module 56, and plug the lead into the USB sound card.

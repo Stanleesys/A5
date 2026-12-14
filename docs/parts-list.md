@@ -10,7 +10,9 @@ Prices are rough UK prices as of December 2026. Shop around: most of this is on 
 | Active cooler for Pi 5 | Dashboards get hot in summer | £5 |
 | 32GB+ A2 microSD card (or an NVMe HAT + SSD for extra robustness) | Storage | £10 |
 | Carlinkit CPC200-CCPA wireless CarPlay dongle | Contains Apple's authentication chip, which a Pi can't provide. react-carplay talks to it | £50 to £70 |
-| 10.1" IPS touchscreen, HDMI or DSI, 1280x800 | The new screen. Measure the dash recess first and pick a size that fits | £60 to £90 |
+| Audi-style 10.25" or 12.3" screen for A5 8T Concert, right-hand drive (used or faulty is fine) | Factory-shaped housing, bracket, glass, panel and touch. Its own electronics aren't used | £60 used to £250 new |
+| HDMI-to-LVDS driver board matched to the panel's part number | Lets the Pi drive the panel. Buy after reading the part number (see [display.md](display.md)) | £30 to £60 |
+| Short right-angle micro-HDMI to HDMI lead | | £8 |
 | USB sound card with 3.5mm out | Clean audio out (the Pi 5 has no headphone jack) | £8 |
 | USB mini microphone | Siri and calls | £8 |
 
@@ -35,15 +37,20 @@ Prices are rough UK prices as of December 2026. Shop around: most of this is on 
 
 | Part | Why | Approx. |
 |---|---|---|
-| 3D-printed bezel or mounting frame | Holds the screen in the factory screen's place. Print it yourself or use a print service | £10 to £30 |
 | Plastic trim tools | Dash trim off without marks | £8 |
-| Torx bits (T20, T25) | Glovebox and dash screws | already in most toolkits |
+| Torx bits (T20, T25) | Dash and glovebox screws | already in most toolkits |
+
+## Fallback panel
+
+| Part | When | Approx. |
+|---|---|---|
+| Waveshare 12.3" 1920x720 HDMI touchscreen (USB touch, 12V) | Only if no driver board exists for the housing's own panel | £120 to £150 |
 
 ## Totals
 
 | Build | Approx. |
 |---|---|
-| Core + power + AUX lead | £270 to £330, plus a coding tool if you don't have one |
+| Everything above (excluding fallback panel) | about £340 to £600, including a coding tool |
 
 ## Optional later
 
