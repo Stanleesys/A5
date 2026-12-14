@@ -28,7 +28,9 @@ Prices are rough UK prices as of December 2026. Shop around: most of this is on 
 
 | Part | Approx. |
 |---|---|
-| FM transmitter with 3.5mm input | £10 to £20 |
+| Hidden MMI 2G AUX: 4 VW/Audi repair wires + 3.5mm lead (needs OBDeleven/VCDS for coding) | £10 to £15 |
+| MOST fibre AUX-in interface, second-hand | varies, often well under new price |
+| FM transmitter with 3.5mm input (bench testing only) | £10 to £20 |
 | MOST fibre AUX-in interface for MMI 2G High | £225 to £290 new |
 
 ## Fitting
@@ -43,7 +45,7 @@ Prices are rough UK prices as of December 2026. Shop around: most of this is on 
 
 | Build | Approx. |
 |---|---|
-| Core + power + FM transmitter | £270 to £330 |
+| Core + power + hidden AUX (if your car supports it) | £270 to £330 |
 | Core + power + MOST AUX interface | £480 to £600 |
 
 ## Optional later
